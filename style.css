@@ -5,6 +5,7 @@
 .home .h1{
     display:grid;
     align-items:center;
+    text-align: center;
 }
 .heater2 .child1 { 
     background-color: rgb(129, 55, 129);
